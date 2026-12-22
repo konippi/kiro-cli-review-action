@@ -32,13 +32,13 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@modelcontextprotocol/client": "2.4.0",
-    "@types/node": "24.19.2",
+    "@biomejs/biome": "2.6.11",
+    "@modelcontextprotocol/client": "2.6.0",
+    "@types/node": "24.19.5",
     "@types/semver": "7.8.0",
     "@vitest/coverage-v8": "4.1.5",
     "esbuild": "0.28.2",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vitest": "4.1.5",
     "yaml": "2.9.1"
   }
